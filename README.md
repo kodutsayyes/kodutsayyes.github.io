@@ -1,1 +1,0 @@
-# kodutsayyes.github.io
